@@ -99,7 +99,7 @@
    </span></button>`}).join("");return`<section class="stage editorial-stage editorial-browse editorial-${n}">
   ${e}${t}
   <section class="editorial-results" aria-labelledby="editorial-results-title">
-   <h1 id="editorial-results-title">${esc(s.name)}</h1>
+   <div class="editorial-results-heading"><div><span class="editorial-library-label">Журнал HUNT OPTIC</span><h1 id="editorial-results-title">${esc(s.name)}</h1></div><span class="editorial-result-count">${slideList.length} материалов</span></div>
    <div class="editorial-items scroll" tabindex="0" role="region" aria-label="Материалы рубрики">${o}</div>
    <button type="button" class="editorial-mobile-info" data-shop-info>О магазине и доставке ↗</button>
   </section>
