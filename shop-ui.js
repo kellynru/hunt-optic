@@ -7,8 +7,8 @@
   <button type="button" class="icon header-search" aria-label="Поиск" aria-expanded="false" aria-controls="header-search-form">${shopIcon("search")}</button>
   <button class="icon shop-header-icon" data-open-favorites aria-label="Избранное">${shopIcon("heart")}<span class="shop-count" data-favorite-count hidden></span></button>
   <button class="icon shop-header-icon" data-open-cart aria-label="Корзина">${shopIcon("cart")}<span class="shop-count" data-cart-count hidden></span></button>
-  <button type="button" class="header-contact" data-contact-kind="question" aria-label="Связаться с HUNT OPTIC">${shopIcon("chat")}<span>Связаться</span></button>
   <a class="header-phone" href="${contacts.tel}" aria-label="Позвонить ${contacts.phone}">${shopIcon("phone")}<span>${contacts.phone}</span></a>
+  <button type="button" class="header-contact" data-contact-kind="question" aria-label="Связаться с HUNT OPTIC">${shopIcon("chat")}<span>Связаться</span></button>
   <button class="icon" id="open-menu" aria-label="Открыть меню" aria-controls="menu" aria-haspopup="dialog" aria-expanded="false"><i class="menu-icon" aria-hidden="true"></i></button>`,t.insertAdjacentHTML("beforeend",`<form id="header-search-form" class="header-search-form" role="search" aria-label="Поиск по каталогу" inert>
   <div class="header-search-bar">
    <span class="header-search-glyph">${shopIcon("search")}</span>
